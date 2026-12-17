@@ -116,6 +116,32 @@ ul.task-list li input[type="checkbox"] {
 
     <article class="publication-card" data-year="2026">
 
+      <h3>Online Ecosystems for Scholarly Discussion: Current Challenges and Design Opportunities</h3>
+
+      <div class="publication-authors">
+        Hongdi Xu, <strong>Xinhe Tian</strong>, Ray Chen, and Spencer Williams
+      </div>
+
+      <div class="publication-meta">
+        <span class="publication-venue">CSCW </span>
+        <span class="publication-year">2026</span>
+      </div>
+
+      <p class="publication-source">
+        Proceedings of the ACM on Human-Computer Interaction. ACM.
+      </p>
+
+      <div class="publication-links">
+        <a href="https://doi.org/10.1145/3872028" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI
+        </a>
+      </div>
+
+    </article>
+
+
+    <article class="publication-card" data-year="2026">
+
       <h3>Reader Practices with AI-Generated Illustrations from Visual Scaffolds to Interpretive Anchors</h3>
 
       <div class="publication-authors">
@@ -130,6 +156,7 @@ ul.task-list li input[type="checkbox"] {
       <p class="publication-source">
         Proceedings of the 14th International Conference on Human-Agent Interaction. ACM, Article 133, 697–699.
       </p>
+
       <div class="publication-links">
         <a href="https://doi.org/10.1145/3841580.3845693" target="_blank" rel="noopener noreferrer">
           <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI
@@ -174,7 +201,7 @@ ul.task-list li input[type="checkbox"] {
       </div>
 
       <div class="publication-meta">
-        <span class="publication-venue">GROUP 2025</span>
+        <span class="publication-venue">GROUP Companion 2025</span>
         <span class="publication-year">2025</span>
       </div>
 
@@ -309,14 +336,11 @@ ul.task-list li input[type="checkbox"] {
     });
 
     sections.forEach(function (section) {
-
       section.hidden =
         !section.querySelector(".publication-card:not([hidden])");
-
     });
 
     empty.hidden = visibleCount !== 0;
-
   }
 
   search.addEventListener("input", filterResearch);
