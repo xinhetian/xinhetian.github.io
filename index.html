@@ -205,6 +205,20 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </section>
 </div>
+<script>
+document.querySelectorAll(".updates-list").forEach(list => {
+  let timer;
+
+  list.addEventListener("scroll", () => {
+    list.classList.add("is-scrolling");
+
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      list.classList.remove("is-scrolling");
+    }, 1000);
+  }, { passive: true });
+});
+</script>
 
 
 <script id="quarto-html-after-body" type="application/javascript">

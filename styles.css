@@ -1083,3 +1083,41 @@ body:has(.teaching-page)
   color: var(--primary);
   font-weight: 600;
 }
+
+.updates-list {
+  max-height: 440px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.updates-list.is-scrolling {
+  scrollbar-color: #b8bec6 transparent;
+}
+
+.updates-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.updates-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.updates-list::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 10px;
+}
+
+.updates-list.is-scrolling::-webkit-scrollbar-thumb {
+  background: #b8bec6;
+}
+
+.update-item {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .updates-list {
+    max-height: 380px;
+  }
+}
