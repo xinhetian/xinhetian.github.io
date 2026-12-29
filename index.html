@@ -35,6 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabby.min.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
@@ -49,33 +50,16 @@ ul.task-list li input[type="checkbox"] {
 <body>
 
 <header class="site-header">
-
   <nav class="site-nav">
-
-
-
     <a class="site-brand" href="index.html">
-
       Home
-
     </a>
-
-
-
     <div class="nav-links">
-
       <a href="research.html">Research</a>
-
       <a href="teaching.html">Teaching</a>
-
       <a href="files/CV.pdf" target="_blank">CV</a>
-
     </div>
-
-
-
   </nav>
-
 </header>
 
 
@@ -90,7 +74,7 @@ ul.task-list li input[type="checkbox"] {
   </div>
 
   <!-- Name -->
-  <h2 class="profile-name">Xinhe Tian</h2>
+  <h2 class="profile-name anchored">Xinhe Tian</h2>
 
   <!-- Position -->
   <div class="profile-position">
@@ -164,7 +148,7 @@ ul.task-list li input[type="checkbox"] {
   <!-- Research Interests -->
   <div class="profile-interests">
 
-    <h3>Research Interests</h3>
+    <h3 class="anchored">Research Interests</h3>
 
     <ul>
       <li>Human–Computer Interaction</li>
@@ -180,7 +164,7 @@ ul.task-list li input[type="checkbox"] {
 <p>I am a Ph.D.&nbsp;student in Information Science at Cornell University, advised by Professor <a href="https://bowers.cornell.edu/people/susan-fussell">Susan R. Fussell</a> in the Communication and Collaborative Technologies Lab.</p>
 <p>My research explores how information technology shapes and supports human understanding and expression, particularly the perceptions and behaviors of people from diverse linguistic backgrounds. I use quantitative and qualitative methods to investigate human interactions with AI and translate empirical insights into interactive system design.</p>
 <p>My broader research vision is to expand possibilities for human communication and collaboration through AI, embracing human diversity rather than normalizing individual differences.</p>
-<h2 id="recent-updates">Recent Updates</h2>
+<h2 id="recent-updates" class="anchored">Recent Updates</h2>
 <div class="updates-list">
 <div class="update-item">
 <p><span class="update-date">Dec 2026</span></p>
@@ -227,6 +211,13 @@ document.querySelectorAll(".updates-list").forEach(list => {
     tabsets.forEach(function(tabset) {
       const tabby = new Tabby('#' + tabset.id);
     });
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

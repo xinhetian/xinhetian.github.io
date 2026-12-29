@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>teaching – Xinhe Tian</title>
+<title>Teaching – Xinhe Tian</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -35,6 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tabby.min.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
@@ -49,33 +50,16 @@ ul.task-list li input[type="checkbox"] {
 <body>
 
 <header class="site-header">
-
   <nav class="site-nav">
-
-
-
     <a class="site-brand" href="index.html">
-
       Home
-
     </a>
-
-
-
     <div class="nav-links">
-
       <a href="research.html">Research</a>
-
       <a href="teaching.html">Teaching</a>
-
       <a href="files/CV.pdf" target="_blank">CV</a>
-
     </div>
-
-
-
   </nav>
-
 </header>
 
 
@@ -95,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>COMM 4450: Computer-Mediated Communication</h3>
+        <h3 class="anchored">COMM 4450: Computer-Mediated Communication</h3>
         <span class="teaching-semester">Spring 2027</span>
       </div>
 
@@ -111,7 +95,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>INFO 2950: Introduction to Data Science</h3>
+        <h3 class="anchored">INFO 2950: Introduction to Data Science</h3>
         <span class="teaching-semester">Fall 2026</span>
       </div>
 
@@ -131,7 +115,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>COMM 2820: Research Methods in Communication Studies</h3>
+        <h3 class="anchored">COMM 2820: Research Methods in Communication Studies</h3>
         <span class="teaching-semester">Spring 2026</span>
       </div>
 
@@ -151,7 +135,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>INFO 3350: Text Mining History and Literature</h3>
+        <h3 class="anchored">INFO 3350: Text Mining History and Literature</h3>
         <span class="teaching-semester">Fall 2025</span>
       </div>
 
@@ -171,7 +155,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>INFO 4940: Advanced NLP for Humanities Research</h3>
+        <h3 class="anchored">INFO 4940: Advanced NLP for Humanities Research</h3>
         <span class="teaching-semester">Spring 2025</span>
       </div>
 
@@ -187,7 +171,7 @@ ul.task-list li input[type="checkbox"] {
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>INFO 4240: Designing Technology for Social Impact</h3>
+        <h3 class="anchored">INFO 4240: Designing Technology for Social Impact</h3>
         <span class="teaching-semester">Fall 2024</span>
       </div>
 
@@ -208,12 +192,12 @@ ul.task-list li input[type="checkbox"] {
 
   <section class="teaching-section">
 
-    <h2>TA Development</h2>
+    <h2 class="anchored">TA Development</h2>
 
     <article class="teaching-card">
 
       <div class="teaching-card-header">
-        <h3>TA Development Consultant</h3>
+        <h3 class="anchored">TA Development Consultant</h3>
         <span class="teaching-semester">May 2025 to May 2026</span>
       </div>
 
@@ -242,6 +226,13 @@ ul.task-list li input[type="checkbox"] {
     tabsets.forEach(function(tabset) {
       const tabby = new Tabby('#' + tabset.id);
     });
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

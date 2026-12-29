@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://xinhetian.github.io/teaching.html</loc>
-    <lastmod>2026-12-20T23:20:28.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://xinhetian.github.io/about.html</loc>
-    <lastmod>2026-11-28T02:25:30.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://xinhetian.github.io/index.html</loc>
-    <lastmod>2026-12-20T23:01:54.000Z</lastmod>
+    <lastmod>2026-12-28T17:29:22.000Z</lastmod>
   </url>
   <url>
     <loc>https://xinhetian.github.io/research.html</loc>
-    <lastmod>2026-12-17T09:21:36.000Z</lastmod>
+    <lastmod>2026-12-28T17:29:22.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://xinhetian.github.io/index.html</loc>
+    <lastmod>2026-12-28T17:29:22.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://xinhetian.github.io/teaching.html</loc>
+    <lastmod>2026-12-28T17:29:22.000Z</lastmod>
   </url>
 </urlset>
